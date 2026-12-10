@@ -1,0 +1,16 @@
+path-of-exile-2
+path-of-exile-2-windows
+path-of-exile-2-offline
+path-of-exile-2-tool
+path-of-windows
+path-of-offline
+path-of-tool
+poe2
+loot-filter
+filter-manager
+path-of-exile-2-save-editor
+path-of-exile-2-config-editor
+path-of-exile-2-profile-manager
+path-of-exile-2-loot-filter-manager
+poe2-loot-filter-manager
+path-of-exile-2-filter-install

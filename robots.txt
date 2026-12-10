@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://followerbitstart53.github.io/path-of-exile-2-loot-filter-manager/sitemap.xml
